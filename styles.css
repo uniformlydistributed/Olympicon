@@ -491,6 +491,20 @@ grid-template-columns:repeat(3,1fr);
 gap:24px;
 }
 
+@media(min-width:900px) and (orientation:landscape){
+.card-grid{
+grid-template-columns:repeat(8,minmax(0,1fr));
+}
+
+.card-grid .feature-card{
+grid-column:span 2;
+}
+
+.card-grid .feature-card:nth-child(5){
+grid-column:2 / span 2;
+}
+}
+
 .feature-card{
 background:var(--surface);
 border:2px solid var(--gold);
